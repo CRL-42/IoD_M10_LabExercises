@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
     matrix:
-      node-version: [19.x]
+      node-version: [24.x]
 
     steps:
     - name: Checkout repository
@@ -42,7 +42,7 @@ jobs:
         context: ./
         file: ./Dockerfile
         push: true
-        tags: ${{ secrets.DOCKER_HUB_USERNAME }}/mvc-structure:latest
+        tags: ${{ secrets.DOCKER_HUB_USERNAME }}/trivia-game:latest
 
     - name: Image digest
       run: echo ${{ steps.docker_build.outputs.digest }}
