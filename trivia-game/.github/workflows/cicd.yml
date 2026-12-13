@@ -8,8 +8,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     strategy:
-    matrix:
-      node-version: [24.x]
+      matrix:
+        node-version: [26.x]
 
     steps:
     - name: Checkout repository
